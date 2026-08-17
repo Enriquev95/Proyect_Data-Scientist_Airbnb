@@ -1,8 +1,8 @@
-🏠 ##**Análisis y Predicción de Precios de Alojamientos en Airbnb – Bogotá**
+## 🏠**Análisis y Predicción de Precios de Alojamientos en Airbnb – Bogotá**
 
 <img width="1536" height="900" alt="Airbnb" src="https://github.com/user-attachments/assets/d642cc1c-911a-4072-912d-9ce42daf722e" />
 
-📌 ## **Introducción**
+## 📌 **Introducción**
 
 ¿Qué determina realmente el precio de un alojamiento en Airbnb?
 
@@ -25,7 +25,7 @@ El objetivo principal es identificar los factores asociados al precio de los alo
   💡 El reto continúa en los alojamientos de mayor precio: el modelo presenta mayores errores en este segmento y tiende a subestimar algunos alojamientos de alto valor.
 
 
-👤 By Enrique Vallejo Peñáfiel
+## 👤 **By Enrique Vallejo Peñáfiel**
 
 Proyecto de Inteligencia de Negocios
 
