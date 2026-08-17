@@ -24,15 +24,14 @@ El objetivo principal es identificar los factores asociados al precio de los alo
 
   💡 El reto continúa en los alojamientos de mayor precio: el modelo presenta mayores errores en este segmento y tiende a subestimar algunos alojamientos de alto valor.
 
-<small><em> Nota sobre la selección geográfica: El proyecto se desarrolló desde Ecuador. Inicialmente se consideró Quito; sin embargo, la disponibilidad de los datos no permitían realizar un análisis comparable al de Bogotá. Por ello, se seleccionó Bogotá como caso de estudio, donde se contó con información suficiente para desarrollar el proceso completo de Data Analytics y Machine Learning. La elección de Bogotá responde a los datos disponibles, no a una menor relevancia del mercado ecuatoriano.
+<small><em> Nota sobre la selección geográfica: El proyecto se desarrolló desde Ecuador. Inicialmente se consideró Quito; sin embargo, la disponibilidad de los datos no permitían realizar un análisis comparable al de Bogotá. Por ello, se seleccionó Bogotá como caso de estudio, donde se contó con información suficiente para desarrollar el proceso completo de Data Analytics y Machine Learning. La elección de Bogotá responde a los datos disponibles, no a una menor relevancia del mercado ecuatoriano.</em></small>
 
 
 ## 👤 **By Enrique Vallejo Peñáfiel**
 
-**Proyecto de Inteligencia de Negocios/Data Science
+**Proyecto de Inteligencia de Negocios/Data Science**
 
 Data Analytics · Machine Learning · Pricing · Airbnb Bogotá
-
 
 ---
 Quito, Ecuador · Julio 2026
